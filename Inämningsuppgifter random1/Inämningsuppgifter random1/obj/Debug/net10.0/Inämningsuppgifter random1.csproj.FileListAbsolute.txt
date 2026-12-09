@@ -1,0 +1,15 @@
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\bin\Debug\net10.0\Inämningsuppgifter random1.exe
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\bin\Debug\net10.0\Inämningsuppgifter random1.deps.json
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\bin\Debug\net10.0\Inämningsuppgifter random1.runtimeconfig.json
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\bin\Debug\net10.0\Inämningsuppgifter random1.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\bin\Debug\net10.0\Inämningsuppgifter random1.pdb
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.AssemblyInfoInputs.cache
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.AssemblyInfo.cs
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.csproj.CoreCompileInputs.cache
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\refint\Inämningsuppgifter random1.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.pdb
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\Inämningsuppgifter random1.genruntimeconfig.cache
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\ref\Inämningsuppgifter random1.dll
+C:\Users\elbo09002\Documents\GitHub\Inlämningsuppgifter random1\Inämningsuppgifter random1\Inämningsuppgifter random1\obj\Debug\net10.0\In_mning.3B2DDB17.Up2Date
